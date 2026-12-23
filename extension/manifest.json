@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Jarvis Agente",
+  "version": "1.0.0",
+  "description": "Agente de IA que recibe órdenes de voz de la app Jarvis y controla el navegador sin robar el foco.",
+  "minimum_chrome_version": "120",
+  "icons": {"16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png"},
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": ["tabs", "scripting", "storage", "alarms"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Jarvis",
+    "default_icon": {"16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png"}
+  }
+}

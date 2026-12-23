@@ -1,0 +1,61 @@
+# ---------- Claves y secretos ----------
+*.env
+*.env.*
+CLAVES*
+*.key
+*.pem
+*.pfx
+credentials*.json
+secrets*.json
+
+# ---------- Datos personales ----------
+STREAMS.txt
+STREAMS.tmp
+*.log
+*.log.*
+
+# ---------- Claude Code, agentes y skills ----------
+.claude/
+.claude*
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+GEMINI.md
+.mcp.json
+.agents/
+/agents/
+/skills/
+skills-lock.json
+.cursor/
+.windsurf/
+
+# ---------- Ejecutable generado (se crea con app/build_exe.py) ----------
+*.exe
+/_internal/
+/app/build/
+/app/dist/
+/app/build_log.txt
+/app/jarvis.ico
+*.spec
+
+# ---------- Entorno de Python y descargas ----------
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+/app/models/
+*.zip
+*.tmp
+
+# ---------- Windows y editores ----------
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+*.lnk
+.vscode/
+.idea/
+*.swp
+*~
+
+# ---------- Extensiones empaquetadas ----------
+*.crx

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Jarvis</title>
+<style>
+  body { font: 13px system-ui, sans-serif; width: 340px; margin: 0; padding: 12px; background: #15171c; color: #e6e6e6; }
+  h1 { font-size: 15px; margin: 0 0 8px; display: flex; align-items: center; gap: 8px; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: #c0392b; }
+  .dot.on { background: #2ecc71; }
+  .muted { color: #9aa0a6; font-size: 12px; }
+  form { display: flex; gap: 6px; margin: 10px 0; }
+  input { flex: 1; background: #22252c; border: 1px solid #333842; color: inherit; border-radius: 6px; padding: 6px 8px; }
+  button { background: #2d6cdf; color: #fff; border: 0; border-radius: 6px; padding: 6px 10px; cursor: pointer; }
+  button.secondary { background: #2a2e36; }
+  .row { display: flex; gap: 6px; align-items: center; margin-top: 6px; }
+  ul { list-style: none; padding: 0; margin: 8px 0 0; max-height: 220px; overflow: auto; }
+  li { padding: 6px 0; border-top: 1px solid #262a31; }
+  li .cmd { font-weight: 600; }
+  li.err .res { color: #ff8a80; }
+  #port { width: 60px; flex: none; }
+</style>
+</head>
+<body>
+  <h1><span id="dot" class="dot"></span> Jarvis <span id="status" class="muted"></span></h1>
+  <form id="form">
+    <input id="text" placeholder="Escribe una orden de prueba…" autocomplete="off">
+    <button type="submit">Enviar</button>
+  </form>
+  <div class="row">
+    <button id="pin" class="secondary" title="Las pestañas de Jarvis se abrirán en esta ventana">Usar esta ventana</button>
+    <span id="pinInfo" class="muted"></span>
+  </div>
+  <div class="row">
+    <span class="muted">Puerto</span><input id="port" type="number">
+    <button id="savePort" class="secondary">Reconectar</button>
+  </div>
+  <ul id="history"></ul>
+  <script src="popup.js" type="module"></script>
+</body>
+</html>

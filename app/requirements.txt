@@ -1,0 +1,10 @@
+vosk
+openwakeword==0.6.0
+onnxruntime
+numpy
+sounddevice
+websockets>=13
+requests
+comtypes
+pystray
+Pillow>=10.1
